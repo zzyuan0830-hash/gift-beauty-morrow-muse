@@ -2,7 +2,7 @@
 
 Execution: managed Codex cloud, `/workspace`, Node 24.19.0, isolated `/workspace/gift-beauty-studio-commercial`. No execution depends on a Mac or local user machine.
 
-No independent Shopify shop, token, real product data or operational credentials supplied. Runtime reports no configured secrets. Existing environment allowlisted shop domains were not contacted or used. Bingkui environment repo and collaboration repo differ; no synchronization performed.
+No independent Shopify shop, token, real product data or operational credentials supplied. Runtime reports no configured secrets. Existing environment allowlisted shop domains were not contacted or used. Another brand's environment repo and collaboration repo differ; no synchronization performed.
 
 User choices: independent frontend + Shopify; US/USD; mainland China merchant; private-label products; China fulfillment; launch fixed/preassembled gift sets only; approve products individually as shipping and data become ready.
 
