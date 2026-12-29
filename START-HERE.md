@@ -7,4 +7,4 @@
 3. 要更新 Cloudflare，使用 `delivery/v5/morrow-muse-v5-cloudflare.zip`，按 `docs/v5/RELEASE-AND-ROLLBACK.md` 上传到已有项目。无需重绑域名。
 4. 日后修改仅从本工程开始，运行 `npm run build:showcase` 生成新的静态包，不分别修改旧 Sites 目录。
 
-本轮完成设计与工程交付，但未替换 `gift.zzyuan.top` 的线上版本，也未接通支付。概念图不能作为实物已存在的证据。品牌暂名的商标和域名权利仍需核验。
+本轮完成设计与工程交付，但未替换 `preview.example.com` 的线上版本，也未接通支付。概念图不能作为实物已存在的证据。品牌暂名的商标和域名权利仍需核验。

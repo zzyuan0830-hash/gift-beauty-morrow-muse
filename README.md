@@ -19,7 +19,7 @@ npm run build
 HOSTNAME=127.0.0.1 PORT=4400 npm run preview:design
 ```
 This starts an internal preview service. A localhost URL is not a publicly shareable deployment.
-For development: `npm run dev:design`. Without explicit design mode or independently configured Shopify, the default is maintenance. `.env.example` documents future commerce configuration; never copy Bingkui credentials or any unrelated store configuration.
+For development: `npm run dev:design`. Without explicit design mode or independently configured Shopify, the default is maintenance. `.env.example` documents future commerce configuration; never copy another brand's credentials or any unrelated store configuration.
 
 ## Validate
 ```
@@ -48,6 +48,6 @@ The production Node build and all three browser suites must pass first. Static e
 - Screenshots, source PNG artwork and logs: `delivery/v5/morrow-muse-v5-test-evidence.zip`.
 - SHA256 and runtime verification: `delivery/v5/SHA256SUMS-V5.txt`, `VERIFIED-V5.json`.
 
-Cloudflare target is the existing `raspy-cherry-c3b6` project bound to `gift.zzyuan.top`. V5 has NOT been uploaded in this round. Public availability and mainland reachability are unverified because the checker did not obtain a website response. Do not infer an outage from the environment error.
+Cloudflare target is the existing `<cloudflare-project-name>` project bound to `preview.example.com`. V5 has NOT been uploaded in this round. Public availability and mainland reachability are unverified because the checker did not obtain a website response. Do not infer an outage from the environment error.
 
 Read [update and rollback instructions](docs/v5/RELEASE-AND-ROLLBACK.md), [handoff](HANDOFF.md), [asset sources](docs/v5/ASSET-REGISTER.md) and [transfer boundaries](docs/RIGHTS-AND-TRANSFER.md). Supplier work and real Shopify onboarding are deferred. A complete concept website is not evidence that a merchant can accept payments or fulfill orders.

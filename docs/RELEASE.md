@@ -2,7 +2,7 @@
 
 ## 发布前
 
-- 保留 v2 和本工程独立，不关联冰葵域名/仓库/店铺。
+- 保留 v2 和本工程独立，不关联其他品牌域名/仓库/店铺。
 - 确认真实独立 shop 主机、平台网络允许、生产专用 token 和 cookie secret。
 - 对所选 Vercel 商业计划、域名、邮箱、Shopify 和支付费用取得明确授权。
 - 使用真实资料完成 SHOPIFY-SETUP.md 和 LIVE-ACCEPTANCE.csv；品牌/图像/商品权利及政策签署完成。

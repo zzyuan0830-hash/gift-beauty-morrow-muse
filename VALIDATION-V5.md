@@ -13,7 +13,7 @@ Development self-test in the isolated cloud project. No independent audit, real 
 | Formatting | passed | `evidence/v5/format.log` |
 | Type check | passed | `evidence/v5/typecheck.log` |
 | Source/archive/runtime integrity | passed: ZIP CRC, SHA256 manifest, extracted startup, 8 routes, image/JS, commerce denial | `delivery/v5/VERIFIED-V5.json` |
-| gift.zzyuan.top public browser checks | UNVERIFIED | `docs/v5/DEPLOYMENT-RECORD.md` |
+| preview.example.com public browser checks | UNVERIFIED | `docs/v5/DEPLOYMENT-RECORD.md` |
 | Mainland Wi-Fi/cellular access | UNVERIFIED | No mainland probe available |
 | Real payments/orders/fulfillment | NOT CONNECTED / UNVERIFIED | Deferred by scope |
 
@@ -33,4 +33,4 @@ Covered: home/catalog/direct routes, all nine concept products and decoded local
 `evidence/v5/static-*` is captured from the generated static build; `server-*` from the Node build. `01-before-*` are current-round V4 baseline captures. Full-page product captures hide the fixed CTA for stitching only; viewport and interaction captures retain real behavior. See `docs/v5/DESIGN-REVIEW.md` for the screenshots inspected and observations.
 
 ## Public check limit
-Current managed session remains on the earlier policy revision without gift.zzyuan.top. Independent web open returned a tool-access error without a site response. User reported a new task with domain allowed but unavailable environment proxy. No claim of a website outage or success is made, and no DNS change was performed. V5 was not deployed during this round.
+Current managed session remains on the earlier policy revision without preview.example.com. Independent web open returned a tool-access error without a site response. User reported a new task with domain allowed but unavailable environment proxy. No claim of a website outage or success is made, and no DNS change was performed. V5 was not deployed during this round.

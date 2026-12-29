@@ -8,7 +8,7 @@ Supplier HTML/PDF uses 640px versions for a compact reference pack. None of thes
 
 # Asset provenance
 
-`public/art/paper-study.svg` and `public/art/ribbon-study.svg` are original vector illustrations created for this implementation. They are decorative paper/ribbon studies, have descriptive alternative text and do not depict saleable products. No Bingkui image, copy or commercial data was used. No remote artwork or v2 AI concept merchandise is copied into the commercial catalog.
+`public/art/paper-study.svg` and `public/art/ribbon-study.svg` are original vector illustrations created for this implementation. They are decorative paper/ribbon studies, have descriptive alternative text and do not depict saleable products. No other brand's image, copy or commercial data was used. No remote artwork or v2 AI concept merchandise is copied into the commercial catalog.
 
 Real product images are delivered from Shopify CDN only after product image verification. The merchant must supply actual product photos and record usage rights in `docs/PRODUCT-INTAKE.csv`. At least three distinct image paths and nonempty alt text are enforced, but uniqueness of camera angle and product correspondence require human review.
 
